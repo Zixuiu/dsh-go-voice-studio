@@ -12,13 +12,28 @@ dsh-go 是运行在 Android 手机上的 DeepSeek Harness。这个插件给它�
 
 ## 安装
 
+从 npm 装到 dsh-go 的当前主机：
+
 ```sh
-npm i -g dsh-go-voice-studio
+dsh plugin --profile web add dsh-go-voice-studio
 ```
 
-或者在 dsh-go 的插件市场里搜索 `dsh-go-voice-studio`。
+也可以直接从 GitHub 装：
+
+```sh
+git clone https://github.com/Zixuiu/dsh-go-voice-studio.git
+dsh plugin --profile web add ./dsh-go-voice-studio
+```
+
+或在 dsh-go 的插件市场里搜索 `dsh-go-voice-studio`。
 
 装好后重启引擎（App 里 `设置 › 引擎 › 重启`），输入框上方会出现「语音工坊」胶囊。
+
+卸载：
+
+```sh
+dsh plugin --profile web remove dsh-go-voice-studio
+```
 
 ## 用法
 
