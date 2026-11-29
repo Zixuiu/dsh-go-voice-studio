@@ -1,0 +1,81 @@
+{
+  "name": "dsh-go-voice-studio",
+  "version": "0.1.1",
+  "private": false,
+  "description": "Turn txt / md / docx files into natural-sounding MP3 audio from the dsh-go phone app. | 在 dsh-go 手机 App 里把 txt / md / docx 文件合成成自然的 MP3 音频。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "dsh-go",
+    "tts",
+    "text-to-speech",
+    "audio",
+    "docx"
+  ],
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib/",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "语音工坊",
+      "en": "Voice Studio"
+    },
+    "icon": "audio",
+    "capabilities": [
+      "files"
+    ],
+    "wants": [
+      "draft"
+    ],
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "open-studio",
+          "label": {
+            "zh": "语音工坊",
+            "en": "Voice"
+          },
+          "icon": "audio"
+        }
+      ],
+      "panels": [
+        {
+          "id": "studio",
+          "title": "语音工坊",
+          "icon": "audio",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel",
+            "plugin"
+          ],
+          "presentation": "sheet"
+        }
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zixuiu/dsh-go-voice-studio.git"
+  },
+  "homepage": "https://github.com/Zixuiu/dsh-go-voice-studio#readme",
+  "bugs": {
+    "url": "https://github.com/Zixuiu/dsh-go-voice-studio/issues"
+  }
+}
